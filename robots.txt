@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://connect2imranaumar2002-byte.github.io/alltoolshub/sitemap.xml

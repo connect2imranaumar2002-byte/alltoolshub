@@ -1,6 +1,6 @@
 # AllToolsHub
 
-A responsive, category-based all-in-one online tools website.
+A responsive, category-based online toolkit focused on clear workflows, practical utilities and a consistent user experience.
 
 ## Project files
 - `index.html` — homepage and category dashboard
@@ -9,7 +9,7 @@ A responsive, category-based all-in-one online tools website.
 - `privacy.html`, `terms.html`, `about.html` — basic site information
 - `robots.txt`, `sitemap.xml` — initial crawler files
 
-## Categories
+## Product categories
 Text, PDF, Image, Video, Financial Calculators, Business, Health & Wellness, Online Calculators, Utility, SEO & Web, Social Media, Developer Tools.
 
 ## Working tools in this initial release
